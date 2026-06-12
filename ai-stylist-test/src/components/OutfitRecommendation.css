@@ -1,0 +1,44 @@
+.recommendation-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.recommendation_details {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    animation: fadeIn 0.8s ease forwards;
+}
+
+.outfit-details {
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 30px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-primary);
+}
+
+.outfit-details p {
+    margin-bottom: 1.2rem;
+}
+
+.outfit-items {
+    padding-left: 20px;
+    margin: 20px 0;
+    color: var(--text-secondary);
+}
+
+.outfit-items li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 5px;
+}
+
+.outfit-items li::marker {
+    color: var(--accent-color);
+    font-weight: bold;
+}
